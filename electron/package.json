@@ -6,7 +6,7 @@
   "homepage": "http://10.2.112.180:8361",
   "author": {
     "name": "hang.guo",
-    "email": "hang.guo@yizhun-ai.com"
+    "email": "hang.guo@Jeff-ai.com"
   },
   "license": "MIT",
   "repository": {
@@ -80,8 +80,8 @@
         "Categories": "Network;AudioVideo;Communication;",
         "Keywords": "p2p;screen;share;video;communication;"
       },
-      "maintainer": "hang.guo <hang.guo@yizhun-ai.com>",
-      "vendor": "YiZhun AI",
+      "maintainer": "hang.guo",
+      "vendor": "Hang",
       "synopsis": "P2P Screen Share Application",
       "description": "A peer-to-peer screen sharing application built with Electron"
     },

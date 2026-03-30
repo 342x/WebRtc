@@ -79,7 +79,7 @@ server {
     
     # 前端静态文件服务
     location / {
-        root /home/yizhun/p2p/viewer;
+        root /home/Jeff/p2p/viewer;
         index index.html;
         try_files $uri $uri/ /index.html;
         
