@@ -1,0 +1,14 @@
+{
+  "server": {
+    "production": {
+      "url": "http://10.2.112.180:8362"  
+    },
+    "development": {
+     "url": "http://10.2.112.180:8362"
+    }
+  },
+  "app": {
+    "name": "P2P Screen Share",
+    "version": "1.0.0"
+  }
+}

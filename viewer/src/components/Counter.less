@@ -1,0 +1,69 @@
+@primary-color: #1890ff;
+@border-radius: 6px;
+@padding: 16px;
+
+.counter {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: @padding;
+  border: 1px solid #d9d9d9;
+  border-radius: @border-radius;
+  text-align: center;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  h2 {
+    color: @primary-color;
+    margin-bottom: 20px;
+  }
+
+  .counter-display {
+    margin: 20px 0;
+    
+    .count {
+      font-size: 48px;
+      font-weight: bold;
+      color: @primary-color;
+    }
+  }
+
+  .counter-buttons {
+    margin: 20px 0;
+    
+    button {
+      width: 60px;
+      height: 40px;
+      margin: 0 10px;
+      border: 1px solid @primary-color;
+      border-radius: @border-radius;
+      background: @primary-color;
+      color: white;
+      font-size: 20px;
+      cursor: pointer;
+      transition: all 0.3s;
+
+      &:hover {
+        background: darken(@primary-color, 10%);
+        transform: translateY(-2px);
+      }
+
+      &:active {
+        transform: translateY(0);
+      }
+    }
+  }
+
+  input {
+    width: 200px;
+    padding: 8px 12px;
+    border: 1px solid #d9d9d9;
+    border-radius: @border-radius;
+    font-size: 14px;
+    
+    &:focus {
+      outline: none;
+      border-color: @primary-color;
+      box-shadow: 0 0 0 2px fade(@primary-color, 20%);
+    }
+  }
+}

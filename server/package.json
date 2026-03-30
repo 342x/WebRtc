@@ -1,0 +1,22 @@
+{
+  "name": "p2p-server",
+  "version": "1.0.0",
+  "description": "P2P通信，基于socket.io和peerjs的简单P2P通信服务器",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^4.18.2",
+    "peerjs": "^1.5.5",
+    "perr": "^0.1.1",
+    "socket.io": "^4.7.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "peer": "^1.0.2"
+  }
+}

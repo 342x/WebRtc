@@ -1,0 +1,105 @@
+{
+  "name": "p2p-screen-share",
+  "version": "1.0.0",
+  "description": "P2P Screen Share Electron App",
+  "main": "main.js",
+  "homepage": "http://10.2.112.180:8361",
+  "author": {
+    "name": "hang.guo",
+    "email": "hang.guo@yizhun-ai.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "10.2.112.180:8361/hang.guo/p2p-screen-share.git"
+  },
+  "scripts": {
+    "start": "electron .",
+    "dev": "NODE_ENV=development electron .",
+    "build": "electron-builder",
+    "dist": "electron-builder --publish=never",
+    "dist:win": "electron-builder --win --x64",
+    "dist:win-portable": "electron-builder --win portable --x64",
+    "dist:linux": "electron-builder --linux --x64",
+    "dist:linux-deb": "electron-builder --linux deb --x64",
+    "dist:all": "electron-builder --win --mac --linux"
+  },
+  "build": {
+    "appId": "com.p2p.screenshare",
+    "productName": "P2P Screen Share",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "config.json"
+    ],
+    "mac": {
+      "category": "public.app-category.productivity"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        },
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "assets/icon.ico",
+      "requestedExecutionLevel": "requireAdministrator",
+      "artifactName": "${productName}-${version}-win64.${ext}",
+      "sign": null,
+      "verifyUpdateCodeSignature": false,
+      "forceCodeSigning": false
+    },
+    "linux": {
+      "target": [
+        {
+          "target": "deb",
+          "arch": ["x64"]
+        },
+        {
+          "target": "AppImage",
+          "arch": ["x64"]
+        },
+        {
+          "target": "tar.gz",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "assets/icon.png",
+      "category": "Network",
+      "artifactName": "${productName}-${version}-linux64.${ext}",
+      "desktop": {
+        "Name": "P2P Screen Share",
+        "Comment": "P2P屏幕共享应用",
+        "Categories": "Network;AudioVideo;Communication;",
+        "Keywords": "p2p;screen;share;video;communication;"
+      },
+      "maintainer": "hang.guo <hang.guo@yizhun-ai.com>",
+      "vendor": "YiZhun AI",
+      "synopsis": "P2P Screen Share Application",
+      "description": "A peer-to-peer screen sharing application built with Electron"
+    },
+    "deb": {
+      "packageCategory": "net",
+      "priority": "optional",
+      "depends": [
+        "gconf2",
+        "gconf-service",
+        "libnotify4",
+        "libappindicator1",
+        "libxtst6",
+        "libnss3"
+      ]
+    }
+  },
+  "devDependencies": {
+    "electron": "^27.0.0",
+    "electron-builder": "^24.6.4"
+  }
+}
